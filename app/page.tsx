@@ -1,10 +1,9 @@
-import { Button } from "@/components/ui/button";
-import Image from "next/image";
+import { HomeHeroSection } from "@/components/HomeHeroSection";
 
 export default function Home() {
     return (
-        <div>
-            <Button>test button</Button>
-        </div>
+        <main className="home-main">
+            <HomeHeroSection />
+        </main>
     );
 }
